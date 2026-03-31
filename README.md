@@ -38,6 +38,12 @@
 
 ## Documents
 
+### Reading Guide (導讀)
+
+| 文件 | 內容 |
+|------|------|
+| [Reading Guide](docs/00-reading-guide.md) | 導讀、閱讀路線圖、核心發現速覽、術語表 |
+
 ### Architecture (架構分析)
 
 | 文件 | 內容 |
@@ -58,6 +64,12 @@
 | [Key Takeaways](docs/09-key-takeaways.md) | 最重要的發現與啟發 |
 | [Security Vulnerabilities](docs/10-security-vulns.md) | 5 個已知 CVE 分析 |
 | [Community Analysis](docs/11-community.md) | 社群反應、衍生項目、HN 討論 |
+
+### Deep Dive (深度解析)
+
+| 文件 | 內容 |
+|------|------|
+| [Source Code Analysis](docs/12-source-code-analysis.md) | 源碼深度解析：架構圖、程式碼片段、設計模式詳解 |
 
 ### Sources (來源)
 
